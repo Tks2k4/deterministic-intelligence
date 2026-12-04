@@ -126,6 +126,8 @@ A focused evaluation can define the target workflow, required evidence, control 
 
 Commercial and technical inquiries: [contact@groundeddi.ai](mailto:contact@groundeddi.ai)
 
+For Grounded DI and DI² enterprise or platform licensing discussions, contact [di2bot@groundeddi.com](mailto:di2bot@groundeddi.com). See [groundeddi.com](https://groundeddi.com/) for the public company site. Any evaluation or license terms require a separate agreement.
+
 ## Repository Scope
 
 This repository preserves Grounded DI's early public demonstrations, terminology, chronology, and authorship record. For current technical and commercial materials, start with the reading guide above.
